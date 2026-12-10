@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @je26
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Sanjaya Purba
 
-<!---
-je26/je26 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Web & Web3 Developer.
+
+## Projects
+
+- **TembusNIP** — CPNS exam preparation platform
+- **Vault Checkout Agent** — AI agent payments on Celo
+
+🌐 https://www.sanjayapurba.com
